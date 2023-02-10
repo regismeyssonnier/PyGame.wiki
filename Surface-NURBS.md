@@ -20,3 +20,15 @@ Another angle 👍
 
 Another shape  🥇 
 ![surfnurbs](https://user-images.githubusercontent.com/67794100/217605392-8b6a44d8-0b13-4463-bd8d-41bd3be687fd.jpg)
+
+The mesh surface nurbs export to  Blender
+With Voronoi Texture 
+![image1](https://user-images.githubusercontent.com/67794100/218168810-8d206708-60ff-4f69-9cb9-a266b5e569e0.png)
+
+With metallic texture:
+![image2](https://user-images.githubusercontent.com/67794100/218168861-c9ecc481-b061-4042-800b-e5ce80e12d0e.png)
+
+With my face 🤣 
+![me](https://user-images.githubusercontent.com/67794100/218168900-28fb1576-44e6-4001-a3f9-5c3edb6e6a56.png)
+
+
