@@ -31,6 +31,10 @@ With metallic texture:
 With my face 🤣 
 ![me](https://user-images.githubusercontent.com/67794100/218168900-28fb1576-44e6-4001-a3f9-5c3edb6e6a56.png)
 
+Another big nurbs
+
+![bignurbs](https://user-images.githubusercontent.com/67794100/218209325-b5a9eaee-a14e-4d32-ae9c-0628083f9a37.jpg)
+
 ## 2. Export to Obj file
 
 Now, you can save the **_surface_** in an **obj file** by pushing the **_`key s`_**.
