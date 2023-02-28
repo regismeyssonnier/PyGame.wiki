@@ -1,8 +1,10 @@
 # Tic Tac Toe
 
-## 1. The game
+## 1. The game AI VS AI
 
-Play against the boss in **_`pushing b`_** in beginning of the game(by default), otherwise _**`push u`**_ to play with 2 players
+Play Boss VS boss in **_`pushing r`_** to see another round of TicTacToeBOSS.
+ 
+AI vs AI : Monte Carlo tree Search VS Minimax Alpha Beta
 
 ## 2. The interface
 
